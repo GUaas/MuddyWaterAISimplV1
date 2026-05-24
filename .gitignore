@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+
+# Build output
+dist/
+build/
+MuddyWaterAI-jianyan/dist/
+MuddyWaterAI-jianyan/node_modules/
+
+# Manus logs
+.manus-logs/
+__manus__/
+MuddyWaterAI-jianyan/.manus-logs/
+MuddyWaterAI-jianyan/client/public/__manus__/
+MuddyWaterAI-jianyan/dist/public/__manus__/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Reports (generated PDFs)
+reports/pdfs/*.pdf
+
+# Model files - tracked with Git LFS
+# (removed individual and wildcard ignores - see .gitattributes)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.bak
+*.tmp
