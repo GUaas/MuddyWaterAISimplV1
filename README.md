@@ -117,7 +117,7 @@ MuddyWaterAI-simpl/
 │   │   ├── utils/                 # Utilities
 │   │   └── config/                # Configuration
 │   ├── simplify_256/              # Fine-tuned model
-│   │   └── simpl_best_model/      # BART simplification model
+│   │   └── simpl_best_model/      # Simplification model
 │   └── run.py                     # Entry point
 │
 └── MuddyWaterAI-jianyan/          # Frontend (React + TypeScript)
