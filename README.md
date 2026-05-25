@@ -6,20 +6,19 @@ A Chinese text simplification system based on fine-tuned BART model, supporting 
 
 ### Core Architecture
 
-MuddyWaterAI uses a fine-tuned **BART (Bidirectional and Auto-Regressive Transformers)** model, optimized specifically for Chinese text simplification tasks.
+MuddyWaterAI uses a fine-tuned **simpl** model, optimized specifically for Chinese text simplification tasks.
 
-| Parameter               | Configuration                       |
-| ----------------------- | ----------------------------------- |
-| Architecture            | Encoder-Decoder (BART-base)         |
-| Parameters              | \~140M                              |
-| Vocabulary Size         | 51,271 tokens                       |
-| Max Position Embeddings | 1024                                |
-| Training Data           | Chinese original → simplified pairs |
+| Parameter | Configuration |
+|-----------|---------------|
+| Architecture | Encoder-Decoder (simpl-base) |
+| Parameters | ~140M |
+| Vocabulary Size | 51,271 tokens |
+| Max Position Embeddings | 1024 |
+| Training Data | Chinese original → simplified pairs |
 
 ### Model Principles
 
-BART is a sequence-to-sequence (Seq2Seq) model with attention mechanism:
-
+simpl is a sequence-to-sequence (Seq2Seq) model with attention mechanism:
 - **Encoder**: Bi-directionally understands input text, capturing context information
 - **Decoder**: Autoregressively generates simplified text
 
@@ -55,7 +54,7 @@ MuddyWaterAISimplify/simplify_256/simpl_best_model/
 └── generation_config.json   # Generation configuration
 ```
 
-***
+---
 
 ## Quick Deployment
 
@@ -103,7 +102,7 @@ npm run build
 npm run dev
 ```
 
-***
+---
 
 ## Project Structure
 
@@ -124,17 +123,17 @@ MuddyWaterAI-simpl/
     └── server/                    # Express server
 ```
 
-***
+---
 
 ## Tech Stack
 
-| Layer    | Technology                   |
-| -------- | ---------------------------- |
-| Model    | BART (PyTorch, Transformers) |
-| Backend  | Flask, SQLAlchemy, MySQL     |
-| Frontend | React, TypeScript, Vite      |
+| Layer | Technology |
+|-------|------------|
+| Model | simpl (PyTorch, Transformers) |
+| Backend | Flask, SQLAlchemy, MySQL |
+| Frontend | React, TypeScript, Vite |
 
-***
+---
 
 ## License
 
