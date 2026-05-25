@@ -12,7 +12,7 @@ MuddyWaterAI uses a fine-tuned **simpl** model, optimized specifically for Chine
 
 | Parameter | Configuration |
 |-----------|---------------|
-| Architecture | Encoder-Decoder (simpl-base) |
+| Architecture | Encoder-Decoder |
 | Parameters | ~140M |
 | Vocabulary Size | 51,271 tokens |
 | Max Position Embeddings | 1024 |
